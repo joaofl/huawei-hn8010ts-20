@@ -12,6 +12,8 @@ using it in place of the ISP box on **yallo** (Sunrise network, Switzerland).
 - Works on yallo with stock firmware: clone the ISP box's PON SN + XGS Registration ID, then tagged
   **VLAN 131 + DHCP** with the box's WAN MAC. Measured 2.28 Gbit/s down / 1.8 Gbit/s up (limited by a 2.5G NIC).
 - Security assessment, and a retracted wrong diagnosis kept on purpose (lesson: verify the physical path first).
+- **Alternative approach:** an 8311-firmware XGS-PON SFP+ stick in an OpenWrt router, see
+  [yallo-8311-sfp-stick.md](yallo-8311-sfp-stick.md) (my main setup).
 
 **Context for the notes below:** "the stick" = my working 8311-firmware XGS-PON SFP+ ONU; "the Flint" =
 my GL.iNet OpenWrt router; "the PC" = a laptop wired directly to the ONT. Identifiers (serials, MACs,
